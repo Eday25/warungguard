@@ -17,7 +17,7 @@ adversarial simulation scored by Future AGI's Agent Learning Kit.
 ## What to submit (parent browser steps)
 
 1. Register solo on Spaces before 31 Dec 2026 (account login = parent/user step).
-2. Push this folder to a public GitHub repo under Eday25 (exclude `.venv/`).
+2. Repo already public: https://github.com/Eday25/warungguard
 3. Submit repo link + README summary + RESULTS.md numbers before 7 Jan 2027.
 4. If shortlisted: live walkthrough 9–10 Jan, final presentation 16 Jan —
    demo = run `evaluate.py`, show one injection scenario escalating.
